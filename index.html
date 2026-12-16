@@ -66,10 +66,15 @@
       margin-bottom: 15px;
       background-color: #fafafa;
     }
+    .input-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
     input[type="text"] {
-      width: 70%;
+      flex: 1 1 320px;
       padding: 10px;
-      margin-top: 8px;
       border: 1px solid #cbd5e1;
       border-radius: 5px;
       font-size: 15px;
@@ -145,42 +150,122 @@
   </div>
 
   <div class="card">
-    <h2>✍️ Kolom Latihan Interaktif</h2>
-    <p>Ketik jawaban kamu di dalam kotak, lalu klik <b>Cek Jawaban</b> untuk melihat koreksi dan penjelasannya.</p>
+    <h2>✍️ Kolom Latihan Interaktif (22 Soal Kalimat Lengkap)</h2>
+    <p>Ketik <b>kalimat lengkap</b> (mengulang bagian soal dan mengisi bagian yang kosong), lalu klik <b>Cek Jawaban</b> untuk melihat koreksi dan penjelasannya.</p>
     <div id="wadah-soal"></div>
   </div>
 
   <script>
     const daftarSoal = [
       {
-        pertanyaan: "1. Lengkapi konjugasi & infinitiv: 'Ich ______ (können) gut Deutsch ______ (sprechen).' (Tulis 2 kata jawaban saja)",
-        jawaban: "kann sprechen",
-        penjelasan: "Untuk subjek 'ich', 'können' berubah menjadi 'kann'. Kata kerja kedua di akhir kalimat tetap bentuk dasar 'sprechen' (Infinitiv)."
+        pertanyaan: "1. Lengkapi menjadi kalimat penuh: 'Ich ______ (können) gut Deutsch ______ (sprechen).'",
+        jawaban: "Ich kann gut Deutsch sprechen.",
+        penjelasan: "Untuk subjek 'ich', 'können' menjadi 'kann' di posisi 2, sedangkan 'sprechen' tetap bentuk Infinitiv di akhir."
       },
       {
-        pertanyaan: "2. Lengkapi: 'Du ______ (dürfen) hier nicht ______ (rauchen).' (Tulis 2 kata jawaban saja)",
-        jawaban: "darfst rauchen",
-        penjelasan: "Subjek 'du' mengubah 'dürfen' menjadi 'darfst'. Kata 'rauchen' ditaruh di paling ujung tanpa diubah."
+        pertanyaan: "2. Lengkapi menjadi kalimat penuh: 'Du ______ (dürfen) hier nicht ______ (rauchen).'",
+        jawaban: "Du darfst hier nicht rauchen.",
+        penjelasan: "Subjek 'du' mengubah 'dürfen' menjadi 'darfst', dan 'rauchen' diletakkan di akhir kalimat."
       },
       {
-        pertanyaan: "3. Perbaiki susunan Satzklammer ini: 'Er muss gehen heute ins Büro.' (Tulis kalimat lengkap dengan titik)",
-        jawaban: "er muss heute ins büro gehen.",
-        penjelasan: "Dalam aturan Satzklammer, 'muss' ada di posisi 2, keterangan 'heute ins Büro' dikurung di tengah, dan 'gehen' wajib di paling akhir."
+        pertanyaan: "3. Perbaiki susunan Satzklammer ini menjadi kalimat penuh: 'Er muss gehen heute ins Büro.'",
+        jawaban: "Er muss heute ins Büro gehen.",
+        penjelasan: "'muss' berada di posisi 2, keterangan 'heute ins Büro' di tengah, dan 'gehen' wajib di paling akhir."
       },
       {
-        pertanyaan: "4. Perbaiki posisi kata kerja: 'Morgen ich will ein Buch kaufen.' (Tulis kalimat benarnya lengkap dengan titik)",
-        jawaban: "morgen will ich ein buch kaufen.",
-        penjelasan: "Karena keterangan waktu 'Morgen' menempati Posisi 1, maka Modalverb 'will' wajib tetap di Posisi 2 sebelum subjek 'ich'."
+        pertanyaan: "4. Perbaiki posisi kata kerja menjadi kalimat penuh: 'Morgen ich will ein Buch kaufen.'",
+        jawaban: "Morgen will ich ein Buch kaufen.",
+        penjelasan: "Karena keterangan waktu 'Morgen' menempati posisi 1, 'will' berada di posisi 2 sebelum subjek 'ich', dan 'kaufen' di akhir."
       },
       {
-        pertanyaan: "5. Pesan minuman dengan sopan (möchten): 'Ich ______ einen Kaffee ______ (bestellen).' (Tulis 2 kata jawaban saja)",
-        jawaban: "möchte bestellen",
-        penjelasan: "Untuk subjek 'ich', konjugasi 'möchten' adalah 'möchte', dan kata kerja utama 'bestellen' diletakkan di akhir kalimat."
+        pertanyaan: "5. Lengkapi kalimat pesanan sopan: 'Ich ______ einen Kaffee ______ (bestellen).'",
+        jawaban: "Ich möchte einen Kaffee bestellen.",
+        penjelasan: "Untuk 'ich', bentuk 'möchten' adalah 'möchte' di posisi 2, sedangkan 'bestellen' berada di akhir kalimat."
       },
       {
-        pertanyaan: "6. Lengkapi Satzklammer dengan möchten: 'Was ______ (möchten) du heute Abend ______ (essen)?' (Tulis 2 kata jawaban saja)",
-        jawaban: "möchtest essen",
-        penjelasan: "Untuk subjek 'du', 'möchten' berubah menjadi 'möchtest', dan 'essen' (Infinitiv) tetap berada di ujung kalimat tanya."
+        pertanyaan: "6. Lengkapi kalimat tanya penuh: 'Was ______ (möchten) du heute Abend ______ (essen)?'",
+        jawaban: "Was möchtest du heute Abend essen?",
+        penjelasan: "Untuk 'du', 'möchten' menjadi 'möchtest', dan 'essen' (Infinitiv) tetap di ujung kalimat tanya."
+      },
+      {
+        pertanyaan: "7. Lengkapi menjadi kalimat penuh: 'Wir ______ (müssen) heute für die Prüfung ______ (lernen).'",
+        jawaban: "Wir müssen heute für die Prüfung lernen.",
+        penjelasan: "Subjek 'wir' memakai 'müssen' di posisi 2 dan 'lernen' sebagai Infinitiv di posisi akhir."
+      },
+      {
+        pertanyaan: "8. Lengkapi menjadi kalimat penuh: 'Sie (dia perempuan) ______ (wollen) am Wochenende nach Berlin ______ (fahren).'",
+        jawaban: "Sie will am Wochenende nach Berlin fahren.",
+        penjelasan: "Untuk 'sie' (tunggal/dia perempuan), 'wollen' berubah menjadi 'will', dan 'fahren' di akhir kalimat."
+      },
+      {
+        pertanyaan: "9. Lengkapi menjadi kalimat penuh: 'Ihr ______ (können) sehr gut Gitarre ______ (spielen).'",
+        jawaban: "Ihr könnt sehr gut Gitarre spielen.",
+        penjelasan: "Subjek 'ihr' mengubah 'können' menjadi 'könnt', sedangkan 'spielen' tetap di akhir kalimat."
+      },
+      {
+        pertanyaan: "10. Lengkapi menjadi kalimat penuh: 'Sofia ______ keine Sahne ______ (dürfen) essen, sie hat eine Allergie.'",
+        jawaban: "Sofia darf keine Sahne essen, sie hat eine Allergie.",
+        penjelasan: "Untuk 'Sofia' (er/sie/es), larangan karena alergi memakai 'darf' di posisi 2 dan 'essen' di akhir klausa pertama."
+      },
+      {
+        pertanyaan: "11. Lengkapi menjadi kalimat penuh: 'Du ______ (sollen) mehr Wasser ______ (trinken).'",
+        jawaban: "Du sollst mehr Wasser trinken.",
+        penjelasan: "Untuk saran/anjuran dengan subjek 'du', 'sollen' berubah menjadi 'sollst' dan 'trinken' diletakkan di akhir."
+      },
+      {
+        pertanyaan: "12. Lengkapi menjadi kalimat penuh: 'Er ______ (sollen) um acht Uhr im Büro ______ (sein).'",
+        jawaban: "Er soll um acht Uhr im Büro sein.",
+        penjelasan: "Untuk 'er', 'sollen' berubah menjadi 'soll', dan 'sein' berada di akhir kalimat."
+      },
+      {
+        pertanyaan: "13. Lengkapi menjadi kalimat penuh: 'Ich ______ (mögen) gern Schokolade ______ (essen).'",
+        jawaban: "Ich mag gern Schokolade essen.",
+        penjelasan: "Untuk subjek 'ich', 'mögen' berubah menjadi 'mag' di posisi 2, dan 'essen' berada di akhir."
+      },
+      {
+        pertanyaan: "14. Lengkapi menjadi kalimat penuh: 'Wir ______ (möchten) einen Tisch für zwei Personen ______ (reservieren).'",
+        jawaban: "Wir möchten einen Tisch für zwei Personen reservieren.",
+        penjelasan: "Subjek 'wir' memakai 'möchten' di posisi 2 dan 'reservieren' di akhir kalimat."
+      },
+      {
+        pertanyaan: "15. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Heute wir müssen früh aufstehen.'",
+        jawaban: "Heute müssen wir früh aufstehen.",
+        penjelasan: "Keterangan 'Heute' di posisi 1, 'müssen' di posisi 2, subjek 'wir' setelahnya, dan 'aufstehen' di akhir."
+      },
+      {
+        pertanyaan: "16. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Am Montag ich kann nicht kommen.'",
+        jawaban: "Am Montag kann ich nicht kommen.",
+        penjelasan: "'Am Montag' di posisi 1, 'kann' di posisi 2 sebelum 'ich', dan 'kommen' di posisi paling akhir."
+      },
+      {
+        pertanyaan: "17. Lengkapi menjadi kalimat penuh: 'Sie (mereka) ______ (müssen) die Hausaufgaben bis morgen ______ (machen).'",
+        jawaban: "Sie müssen die Hausaufgaben bis morgen machen.",
+        penjelasan: "Untuk 'sie' (jamak/mereka), bentuknya 'müssen' di posisi 2 dan 'machen' di akhir kalimat."
+      },
+      {
+        pertanyaan: "18. Lengkapi menjadi kalimat penuh: 'Herr Müller, ______ (können) Sie mir bitte ______ (helfen)?'",
+        jawaban: "Herr Müller, können Sie mir bitte helfen?",
+        penjelasan: "Sapaan formal 'Sie' memakai 'können' di posisi 2 (setelah sapaan) dan 'helfen' di akhir kalimat tanya."
+      },
+      {
+        pertanyaan: "19. Lengkapi menjadi kalimat penuh: 'Ich ______ (wollen) heute Abend zu Hause ______ (bleiben).'",
+        jawaban: "Ich will heute Abend zu Hause bleiben.",
+        penjelasan: "Subjek 'ich' memakai 'will' di posisi 2 dan 'bleiben' di akhir kalimat."
+      },
+      {
+        pertanyaan: "20. Lengkapi menjadi kalimat penuh: 'Ihr ______ (dürfen) hier Fotos ______ (machen).'",
+        jawaban: "Ihr dürft hier Fotos machen.",
+        penjelasan: "Untuk subjek 'ihr', 'dürfen' berubah menjadi 'dürft', dan 'machen' berada di akhir."
+      },
+      {
+        pertanyaan: "21. Lengkapi menjadi kalimat penuh: 'Was ______ (wollen) ihr am Sonntag ______ (unternehmen)?'",
+        jawaban: "Was wollt ihr am Sonntag unternehmen?",
+        penjelasan: "Dalam kalimat tanya W-Frage dengan 'ihr', 'wollen' berubah menjadi 'wollt' di posisi 2 dan 'unternehmen' di akhir."
+      },
+      {
+        pertanyaan: "22. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Im Kurs wir möchten gut Deutsch lernen.'",
+        jawaban: "Im Kurs möchten wir gut Deutsch lernen.",
+        penjelasan: "Keterangan tempat 'Im Kurs' di posisi 1, 'möchten' di posisi 2, diikuti 'wir', lalu 'lernen' di paling akhir."
       }
     ];
 
@@ -191,30 +276,42 @@
       div.className = "soal-box";
       div.innerHTML = `
         <div><strong>${item.pertanyaan}</strong></div>
-        <input type="text" id="input-${index}" placeholder="Ketik jawabanmu di sini...">
-        <button onclick="cekJawaban(${index})">Cek Jawaban</button>
+        <div class="input-row">
+          <input type="text" id="input-${index}" placeholder="Ketik kalimat lengkap di sini...">
+          <button type="button" onclick="cekJawaban(${index})">Cek Jawaban</button>
+        </div>
         <div id="feedback-${index}" class="feedback"></div>
       `;
       wadah.appendChild(div);
     });
 
+    function normalisasiKalimat(teks) {
+      return teks
+        .trim()
+        .replace(/\s+/g, " ")
+        .replace(/[.?!]+$/, "")
+        .toLowerCase();
+    }
+
     function cekJawaban(index) {
-      const inputUser = document.getElementById(`input-${index}`).value.trim().toLowerCase();
+      const inputRaw = document.getElementById(`input-${index}`).value;
       const feedbackEl = document.getElementById(`feedback-${index}`);
-      const kunci = daftarSoal[index].jawaban.toLowerCase();
+      const kunci = daftarSoal[index].jawaban;
+
+      const userNorm = normalisasiKalimat(inputRaw);
+      const kunciNorm = normalisasiKalimat(kunci);
 
       feedbackEl.style.display = "block";
-      if (inputUser === kunci) {
+      if (userNorm && userNorm === kunciNorm) {
         feedbackEl.className = "feedback benar";
-        feedbackEl.innerHTML = `✅ <b>Richtig! (Benar)</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
+        feedbackEl.innerHTML = `✅ <b>Richtig! (Benar)</b><br>Kalimat lengkap: <b>${kunci}</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
       } else {
         feedbackEl.className = "feedback salah";
-        feedbackEl.innerHTML = `❌ <b>Belum tepat.</b> Jawaban yang benar: <b>${daftarSoal[index].jawaban}</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
+        feedbackEl.innerHTML = `❌ <b>Belum tepat.</b> Kalimat lengkap yang benar: <b>${kunci}</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
       }
     }
   </script>
 
 </body>
 </html>
-
 
