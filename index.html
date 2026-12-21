@@ -1,317 +1,122 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Belajar Jerman A1: Modalverben (+ möchten) & Satzklammer</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f6f9;
-      color: #333;
-      max-width: 920px;
-      margin: 30px auto;
-      padding: 20px;
-      line-height: 1.6;
-    }
-    .card {
-      background: #ffffff;
-      padding: 25px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-      margin-bottom: 25px;
-    }
-    h1, h2 {
-      color: #1a365d;
-      margin-top: 0;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 15px 0;
-      font-size: 14px;
-    }
-    th, td {
-      border: 1px solid #cbd5e1;
-      padding: 8px 6px;
-      text-align: center;
-    }
-    th {
-      background-color: #1a365d;
-      color: white;
-    }
-    th.highlight-col {
-      background-color: #2b6cb0;
-    }
-    tr:nth-child(even) {
-      background-color: #f8fafc;
-    }
-    .rumus {
-      background-color: #ebf8ff;
-      border-left: 5px solid #3182ce;
-      padding: 12px 15px;
-      font-weight: bold;
-      margin: 15px 0;
-    }
-    .catatan-box {
-      background-color: #fefcbf;
-      border-left: 5px solid #d69e2e;
-      padding: 10px 15px;
-      margin-top: 15px;
-      font-size: 14px;
-    }
-    .soal-box {
-      border: 1px solid #e2e8f0;
-      padding: 15px;
-      border-radius: 8px;
-      margin-bottom: 15px;
-      background-color: #fafafa;
-    }
-    .input-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 10px;
-    }
-    input[type="text"] {
-      flex: 1 1 320px;
-      padding: 10px;
-      border: 1px solid #cbd5e1;
-      border-radius: 5px;
-      font-size: 15px;
-    }
-    button {
-      padding: 10px 18px;
-      background-color: #2b6cb0;
-      color: white;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 15px;
-      font-weight: bold;
-    }
-    button:hover {
-      background-color: #1a365d;
-    }
-    .feedback {
-      margin-top: 10px;
-      padding: 10px;
-      border-radius: 5px;
-      display: none;
-    }
-    .benar {
-      background-color: #c6f6d5;
-      color: #22543d;
-      border: 1px solid #9ae6b4;
-    }
-    .salah {
-      background-color: #fed7d7;
-      color: #742a2a;
-      border: 1px solid #feb2b2;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutsch A1 – Netzwerk neu (Kapitel 1–12)</title>
+<style>
+:root{--bg:#f4f6f9;--card:#ffffff;--text:#333333;--head:#1a365d;--line:#cbd5e1;--th:#1a365d;--thtext:#ffffff;--alt:#f8fafc;--quote-bg:#ebf8ff;--quote-bd:#3182ce;--link:#2b6cb0;--code:#edf2f7}
+@media (prefers-color-scheme: dark){:root{--bg:#0f1720;--card:#17212d;--text:#e2e8f0;--head:#90cdf4;--line:#2d3b4d;--th:#2c5282;--thtext:#ffffff;--alt:#1b2735;--quote-bg:#1a2c42;--quote-bd:#63b3ed;--link:#90cdf4;--code:#243246}}
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--bg);color:var(--text);max-width:920px;margin:0 auto;padding:16px;line-height:1.6;font-size:16px}
+.card{background:var(--card);padding:22px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.08);margin-bottom:20px}
+h1,h2,h3{color:var(--head);margin-top:1.2em}
+h1{margin-top:0;font-size:1.6em}
+a{color:var(--link)}
+.wrap{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 6px;text-align:center}
+th{background:var(--th);color:var(--thtext)}
+tr:nth-child(even){background:var(--alt)}
+blockquote{background:var(--quote-bg);border-left:5px solid var(--quote-bd);margin:14px 0;padding:10px 15px}
+blockquote p{margin:6px 0}
+code{background:var(--code);padding:1px 5px;border-radius:4px}
+.nav{font-size:14px;margin-bottom:10px}
+li{margin:4px 0}
+@media (max-width:480px){body{padding:10px}.card{padding:16px}}
+</style>
 </head>
 <body>
-
-  <div class="card">
-    <h1>🇩🇪 Modul A1: Modalverben (+ möchten) & Satzklammer</h1>
-    <p><strong>1. Ringkasan Konjugasi Modalverben (Waktu Sekarang):</strong><br>
-    Bentuk <b>ich</b> dan <b>er/sie/es</b> selalu sama! Khusus untuk <b>möchten</b> (ingin/sopan), akhiran untuk <i>ich</i> dan <i>er/sie/es</i> adalah <b>-e</b> (<b>möchte</b>).</p>
-
-    <table>
-      <tr>
-        <th>Subjek</th>
-        <th>können<br>(bisa)</th>
-        <th>müssen<br>(harus)</th>
-        <th>wollen<br>(ingin)</th>
-        <th>dürfen<br>(boleh)</th>
-        <th>sollen<br>(seharusnya)</th>
-        <th>mögen<br>(suka)</th>
-        <th class="highlight-col">möchten<br>(ingin/sopan)</th>
-      </tr>
-      <tr><td><b>ich</b></td><td><b>kann</b></td><td><b>muss</b></td><td><b>will</b></td><td><b>darf</b></td><td><b>soll</b></td><td><b>mag</b></td><td><b>möchte</b></td></tr>
-      <tr><td><b>du</b></td><td>kannst</td><td>musst</td><td>willst</td><td>darfst</td><td>sollst</td><td>magst</td><td>möchtest</td></tr>
-      <tr><td><b>er/sie/es</b></td><td><b>kann</b></td><td><b>muss</b></td><td><b>will</b></td><td><b>darf</b></td><td><b>soll</b></td><td><b>mag</b></td><td><b>möchte</b></td></tr>
-      <tr><td><b>wir</b></td><td>können</td><td>müssen</td><td>wollen</td><td>dürfen</td><td>sollen</td><td>mögen</td><td>möchten</td></tr>
-      <tr><td><b>ihr</b></td><td>könnt</td><td>müsst</td><td>wollt</td><td>dürft</td><td>sollt</td><td>mögt</td><td>möchtet</td></tr>
-      <tr><td><b>sie/Sie</b></td><td>können</td><td>müssen</td><td>wollen</td><td>dürfen</td><td>sollen</td><td>mögen</td><td>möchten</td></tr>
-    </table>
-
-    <div class="catatan-box">
-      💡 <b>Bedanya <i>wollen</i> vs <i>möchten</i>:</b><br>
-      • <b>wollen</b> = keinginan kuat / rencana tegas (terkesan menuntut jika dipakai saat memesan makanan).<br>
-      • <b>möchten</b> = keinginan yang sopan / halus (wajib dipakai saat memesan di restoran/kafe: <i>"Ich möchte einen Kaffee bestellen."</i>).
-    </div>
-
-    <p><strong>2. Aturan Satzklammer (Kurungan Kalimat):</strong></p>
-    <div class="rumus">
-      [Posisi 1: Subjek] + [Posisi 2: Modalverb / möchten] + [Tengah: Keterangan/Objek] + [Posisi Akhir: Infinitiv]
-    </div>
-    <p>Contoh: <i>Ich <b>möchte</b> heute Abend Pizza <b>essen</b>.</i> (Saya ingin makan pizza malam ini.)</p>
-  </div>
-
-  <div class="card">
-    <h2>✍️ Kolom Latihan Interaktif (22 Soal Kalimat Lengkap)</h2>
-    <p>Ketik <b>kalimat lengkap</b> (mengulang bagian soal dan mengisi bagian yang kosong), lalu klik <b>Cek Jawaban</b> untuk melihat koreksi dan penjelasannya.</p>
-    <div id="wadah-soal"></div>
-  </div>
-
-  <script>
-    const daftarSoal = [
-      {
-        pertanyaan: "1. Lengkapi menjadi kalimat penuh: 'Ich ______ (können) gut Deutsch ______ (sprechen).'",
-        jawaban: "Ich kann gut Deutsch sprechen.",
-        penjelasan: "Untuk subjek 'ich', 'können' menjadi 'kann' di posisi 2, sedangkan 'sprechen' tetap bentuk Infinitiv di akhir."
-      },
-      {
-        pertanyaan: "2. Lengkapi menjadi kalimat penuh: 'Du ______ (dürfen) hier nicht ______ (rauchen).'",
-        jawaban: "Du darfst hier nicht rauchen.",
-        penjelasan: "Subjek 'du' mengubah 'dürfen' menjadi 'darfst', dan 'rauchen' diletakkan di akhir kalimat."
-      },
-      {
-        pertanyaan: "3. Perbaiki susunan Satzklammer ini menjadi kalimat penuh: 'Er muss gehen heute ins Büro.'",
-        jawaban: "Er muss heute ins Büro gehen.",
-        penjelasan: "'muss' berada di posisi 2, keterangan 'heute ins Büro' di tengah, dan 'gehen' wajib di paling akhir."
-      },
-      {
-        pertanyaan: "4. Perbaiki posisi kata kerja menjadi kalimat penuh: 'Morgen ich will ein Buch kaufen.'",
-        jawaban: "Morgen will ich ein Buch kaufen.",
-        penjelasan: "Karena keterangan waktu 'Morgen' menempati posisi 1, 'will' berada di posisi 2 sebelum subjek 'ich', dan 'kaufen' di akhir."
-      },
-      {
-        pertanyaan: "5. Lengkapi kalimat pesanan sopan: 'Ich ______ einen Kaffee ______ (bestellen).'",
-        jawaban: "Ich möchte einen Kaffee bestellen.",
-        penjelasan: "Untuk 'ich', bentuk 'möchten' adalah 'möchte' di posisi 2, sedangkan 'bestellen' berada di akhir kalimat."
-      },
-      {
-        pertanyaan: "6. Lengkapi kalimat tanya penuh: 'Was ______ (möchten) du heute Abend ______ (essen)?'",
-        jawaban: "Was möchtest du heute Abend essen?",
-        penjelasan: "Untuk 'du', 'möchten' menjadi 'möchtest', dan 'essen' (Infinitiv) tetap di ujung kalimat tanya."
-      },
-      {
-        pertanyaan: "7. Lengkapi menjadi kalimat penuh: 'Wir ______ (müssen) heute für die Prüfung ______ (lernen).'",
-        jawaban: "Wir müssen heute für die Prüfung lernen.",
-        penjelasan: "Subjek 'wir' memakai 'müssen' di posisi 2 dan 'lernen' sebagai Infinitiv di posisi akhir."
-      },
-      {
-        pertanyaan: "8. Lengkapi menjadi kalimat penuh: 'Sie (dia perempuan) ______ (wollen) am Wochenende nach Berlin ______ (fahren).'",
-        jawaban: "Sie will am Wochenende nach Berlin fahren.",
-        penjelasan: "Untuk 'sie' (tunggal/dia perempuan), 'wollen' berubah menjadi 'will', dan 'fahren' di akhir kalimat."
-      },
-      {
-        pertanyaan: "9. Lengkapi menjadi kalimat penuh: 'Ihr ______ (können) sehr gut Gitarre ______ (spielen).'",
-        jawaban: "Ihr könnt sehr gut Gitarre spielen.",
-        penjelasan: "Subjek 'ihr' mengubah 'können' menjadi 'könnt', sedangkan 'spielen' tetap di akhir kalimat."
-      },
-      {
-        pertanyaan: "10. Lengkapi menjadi kalimat penuh: 'Sofia ______ keine Sahne ______ (dürfen) essen, sie hat eine Allergie.'",
-        jawaban: "Sofia darf keine Sahne essen, sie hat eine Allergie.",
-        penjelasan: "Untuk 'Sofia' (er/sie/es), larangan karena alergi memakai 'darf' di posisi 2 dan 'essen' di akhir klausa pertama."
-      },
-      {
-        pertanyaan: "11. Lengkapi menjadi kalimat penuh: 'Du ______ (sollen) mehr Wasser ______ (trinken).'",
-        jawaban: "Du sollst mehr Wasser trinken.",
-        penjelasan: "Untuk saran/anjuran dengan subjek 'du', 'sollen' berubah menjadi 'sollst' dan 'trinken' diletakkan di akhir."
-      },
-      {
-        pertanyaan: "12. Lengkapi menjadi kalimat penuh: 'Er ______ (sollen) um acht Uhr im Büro ______ (sein).'",
-        jawaban: "Er soll um acht Uhr im Büro sein.",
-        penjelasan: "Untuk 'er', 'sollen' berubah menjadi 'soll', dan 'sein' berada di akhir kalimat."
-      },
-      {
-        pertanyaan: "13. Lengkapi menjadi kalimat penuh: 'Ich ______ (mögen) gern Schokolade ______ (essen).'",
-        jawaban: "Ich mag gern Schokolade essen.",
-        penjelasan: "Untuk subjek 'ich', 'mögen' berubah menjadi 'mag' di posisi 2, dan 'essen' berada di akhir."
-      },
-      {
-        pertanyaan: "14. Lengkapi menjadi kalimat penuh: 'Wir ______ (möchten) einen Tisch für zwei Personen ______ (reservieren).'",
-        jawaban: "Wir möchten einen Tisch für zwei Personen reservieren.",
-        penjelasan: "Subjek 'wir' memakai 'möchten' di posisi 2 dan 'reservieren' di akhir kalimat."
-      },
-      {
-        pertanyaan: "15. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Heute wir müssen früh aufstehen.'",
-        jawaban: "Heute müssen wir früh aufstehen.",
-        penjelasan: "Keterangan 'Heute' di posisi 1, 'müssen' di posisi 2, subjek 'wir' setelahnya, dan 'aufstehen' di akhir."
-      },
-      {
-        pertanyaan: "16. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Am Montag ich kann nicht kommen.'",
-        jawaban: "Am Montag kann ich nicht kommen.",
-        penjelasan: "'Am Montag' di posisi 1, 'kann' di posisi 2 sebelum 'ich', dan 'kommen' di posisi paling akhir."
-      },
-      {
-        pertanyaan: "17. Lengkapi menjadi kalimat penuh: 'Sie (mereka) ______ (müssen) die Hausaufgaben bis morgen ______ (machen).'",
-        jawaban: "Sie müssen die Hausaufgaben bis morgen machen.",
-        penjelasan: "Untuk 'sie' (jamak/mereka), bentuknya 'müssen' di posisi 2 dan 'machen' di akhir kalimat."
-      },
-      {
-        pertanyaan: "18. Lengkapi menjadi kalimat penuh: 'Herr Müller, ______ (können) Sie mir bitte ______ (helfen)?'",
-        jawaban: "Herr Müller, können Sie mir bitte helfen?",
-        penjelasan: "Sapaan formal 'Sie' memakai 'können' di posisi 2 (setelah sapaan) dan 'helfen' di akhir kalimat tanya."
-      },
-      {
-        pertanyaan: "19. Lengkapi menjadi kalimat penuh: 'Ich ______ (wollen) heute Abend zu Hause ______ (bleiben).'",
-        jawaban: "Ich will heute Abend zu Hause bleiben.",
-        penjelasan: "Subjek 'ich' memakai 'will' di posisi 2 dan 'bleiben' di akhir kalimat."
-      },
-      {
-        pertanyaan: "20. Lengkapi menjadi kalimat penuh: 'Ihr ______ (dürfen) hier Fotos ______ (machen).'",
-        jawaban: "Ihr dürft hier Fotos machen.",
-        penjelasan: "Untuk subjek 'ihr', 'dürfen' berubah menjadi 'dürft', dan 'machen' berada di akhir."
-      },
-      {
-        pertanyaan: "21. Lengkapi menjadi kalimat penuh: 'Was ______ (wollen) ihr am Sonntag ______ (unternehmen)?'",
-        jawaban: "Was wollt ihr am Sonntag unternehmen?",
-        penjelasan: "Dalam kalimat tanya W-Frage dengan 'ihr', 'wollen' berubah menjadi 'wollt' di posisi 2 dan 'unternehmen' di akhir."
-      },
-      {
-        pertanyaan: "22. Perbaiki urutan Satzklammer menjadi kalimat penuh: 'Im Kurs wir möchten gut Deutsch lernen.'",
-        jawaban: "Im Kurs möchten wir gut Deutsch lernen.",
-        penjelasan: "Keterangan tempat 'Im Kurs' di posisi 1, 'möchten' di posisi 2, diikuti 'wir', lalu 'lernen' di paling akhir."
-      }
-    ];
-
-    const wadah = document.getElementById("wadah-soal");
-
-    daftarSoal.forEach((item, index) => {
-      const div = document.createElement("div");
-      div.className = "soal-box";
-      div.innerHTML = `
-        <div><strong>${item.pertanyaan}</strong></div>
-        <div class="input-row">
-          <input type="text" id="input-${index}" placeholder="Ketik kalimat lengkap di sini...">
-          <button type="button" onclick="cekJawaban(${index})">Cek Jawaban</button>
-        </div>
-        <div id="feedback-${index}" class="feedback"></div>
-      `;
-      wadah.appendChild(div);
-    });
-
-    function normalisasiKalimat(teks) {
-      return teks
-        .trim()
-        .replace(/\s+/g, " ")
-        .replace(/[.?!]+$/, "")
-        .toLowerCase();
-    }
-
-    function cekJawaban(index) {
-      const inputRaw = document.getElementById(`input-${index}`).value;
-      const feedbackEl = document.getElementById(`feedback-${index}`);
-      const kunci = daftarSoal[index].jawaban;
-
-      const userNorm = normalisasiKalimat(inputRaw);
-      const kunciNorm = normalisasiKalimat(kunci);
-
-      feedbackEl.style.display = "block";
-      if (userNorm && userNorm === kunciNorm) {
-        feedbackEl.className = "feedback benar";
-        feedbackEl.innerHTML = `✅ <b>Richtig! (Benar)</b><br>Kalimat lengkap: <b>${kunci}</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
-      } else {
-        feedbackEl.className = "feedback salah";
-        feedbackEl.innerHTML = `❌ <b>Belum tepat.</b> Kalimat lengkap yang benar: <b>${kunci}</b><br>Penjelasan: ${daftarSoal[index].penjelasan}`;
-      }
-    }
-  </script>
-
+<div class="card">
+<h1>Deutsch A1 – Netzwerk neu (Kapitel 1–12)</h1>
+<p>Catatan belajar bahasa Jerman A1 per bab: tema, gramatik (dengan tabel konjugasi dan deklinasi), kosakata, dan contoh.</p>
+<blockquote>
+<p>Judul dan topik Kapitel 9–12 mengikuti buku. Kapitel 1–8 mengikuti silabus yang ditemukan, dan isi Kapitel 8 masih perkiraan dari judulnya. Cocokkan semuanya dengan kotak <em>Grammatik</em> di akhir tiap bab.</p>
+</blockquote>
+<h2>Daftar isi</h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Bab</th>
+<th>Tema</th>
+<th>Fokus gramatik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="kapitel-01.html">Kapitel 1</a></td>
+<td>Guten Tag!</td>
+<td>W-Frage, Präsens, sein</td>
+</tr>
+<tr>
+<td><a href="kapitel-02.html">Kapitel 2</a></td>
+<td>Freunde, Kollegen und ich</td>
+<td>haben, artikel, plural, ja/nein-Frage</td>
+</tr>
+<tr>
+<td><a href="kapitel-03.html">Kapitel 3</a></td>
+<td>In Hamburg</td>
+<td>imperatif, lokasi, arah</td>
+</tr>
+<tr>
+<td><a href="kapitel-04.html">Kapitel 4</a></td>
+<td>Guten Appetit!</td>
+<td>Akkusativ, vokal berubah, negasi</td>
+</tr>
+<tr>
+<td><a href="kapitel-05.html">Kapitel 5</a></td>
+<td>Alltag und Familie</td>
+<td>kata kerja trennbar, jam, possessiv</td>
+</tr>
+<tr>
+<td><a href="kapitel-06.html">Kapitel 6</a></td>
+<td>Zeit mit Freunden</td>
+<td>pronomen, für + Akkusativ, Präteritum sein/haben</td>
+</tr>
+<tr>
+<td><a href="kapitel-07.html">Kapitel 7</a></td>
+<td>Arbeitsalltag</td>
+<td>Modalverb, keterangan tempat</td>
+</tr>
+<tr>
+<td><a href="kapitel-08.html">Kapitel 8</a></td>
+<td>Fit und gesund</td>
+<td>sollen, saran, keluhan</td>
+</tr>
+<tr>
+<td><a href="kapitel-09.html">Kapitel 9</a></td>
+<td>Meine Wohnung!</td>
+<td>Wechselpräpositionen, kata sifat</td>
+</tr>
+<tr>
+<td><a href="kapitel-10.html">Kapitel 10</a></td>
+<td>Studium und Beruf</td>
+<td>Perfekt, Partizip II</td>
+</tr>
+<tr>
+<td><a href="kapitel-11.html">Kapitel 11</a></td>
+<td>Die Jacke gefällt mir!</td>
+<td>kata kerja + Dativ, welch-, dies-</td>
+</tr>
+<tr>
+<td><a href="kapitel-12.html">Kapitel 12</a></td>
+<td>Ab in den Urlaub!</td>
+<td>Präteritum, nach/in/an, perbandingan</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Lampiran</h2>
+<ul>
+<li><a href="lampiran-a-deklinasi.html">Lampiran A – Deklinasi artikel (der/den/dem)</a></li>
+<li><a href="lampiran-b-latihan.html">Lampiran B – Latihan dan kunci</a></li>
+<li><a href="lampiran-c-menulis.html">Lampiran C – Menulis: undangan, jawaban, surat pos</a></li>
+<li><a href="lampiran-d-strategi.html">Lampiran D – Strategi belajar</a></li>
+</ul>
+<h2>Dua aturan dasar</h2>
+<ul>
+<li><strong>Konjugasi</strong> (perubahan kata kerja) mengikuti subjek.</li>
+<li><strong>Deklinasi</strong> (perubahan artikel) mengikuti peran kata benda dalam kalimat.</li>
+</ul>
+</div>
 </body>
 </html>
-
